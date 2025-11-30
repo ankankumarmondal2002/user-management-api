@@ -9,36 +9,36 @@ All API tests were performed using Thunder Client, and screenshots are embedded 
 # 📁 Project Structure
 
 user-management-api/
-│ server.js
-│ package.json
-│ README.md
+│── server.js
+│── package.json
+│── README.md
 │
 ├── routes/
-│ userRoutes.js
+│   └── userRoutes.js
 │
 ├── middleware/
-│ logger.js
-│ validateUser.js
+│   ├── logger.js
+│   └── validateUser.js
 │
 ├── data/
-│ users.js
+│   └── users.js
 │
 └── docs/
-└── screenshots/
-get-users.png
-get-user-1.png
-get-user-999.png
-post-user-valid.png
-post-user-invalid.png
-put-user-3.png
-put-user-999.png
-put-user-invalid.png
-delete-user-3.png
-delete-user-999.png
+    └── screenshots/
+        ├── get-users.png
+        ├── get-user-1.png
+        ├── get-user-999.png
+        ├── post-user-valid.png
+        ├── post-user-invalid.png
+        ├── put-user-3.png
+        ├── put-user-999.png
+        ├── put-user-invalid.png
+        ├── delete-user-3.png
+        └── delete-user-999.png
 
 ---
 
-# 🚀 How to Run the Project
+# How to Run the Project
 
 ### Install dependencies:
 
